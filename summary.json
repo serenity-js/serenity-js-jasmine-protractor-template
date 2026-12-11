@@ -1,17 +1,17 @@
 {
   "$schema": "https://serenity-js.org/schemas/report-summary.json",
-  "generated": "2026-12-10T06:42:47.577Z",
+  "generated": "2026-12-11T05:02:19.729Z",
   "title": "acceptance-tests",
   "schemaVersion": 1,
   "reportUrl": "./index.html",
   "ci": {
-    "commit": "2d7405e3f3989663c0a424caa180bd76ea9bfa2a",
+    "commit": "6e242b0d741f2284abaa58d240d2c60fb20dc7ab",
     "branch": "main",
-    "jobUrl": "https://github.com/serenity-js/serenity-js-jasmine-protractor-template/actions/runs/48489360977"
+    "jobUrl": "https://github.com/serenity-js/serenity-js-jasmine-protractor-template/actions/runs/48717395760"
   },
   "latestRun": {
-    "timestamp": "2026-12-10T06:42:46.471Z",
-    "label": "4395",
+    "timestamp": "2026-12-11T05:02:18.520Z",
+    "label": "4400",
     "totals": {
       "passed": 1,
       "failed": 0,
@@ -20,9 +20,9 @@
       "compromised": 0,
       "error": 0
     },
-    "duration": 1080
+    "duration": 1159
   },
-  "runs": 33,
+  "runs": 34,
   "delta": {
     "passed": 0,
     "failed": 0,
@@ -48,7 +48,7 @@
     {
       "name": "tells people what they're reading",
       "source": "serenity-js_website.spec.ts:10",
-      "duration": 1080
+      "duration": 1159
     }
   ]
 }
